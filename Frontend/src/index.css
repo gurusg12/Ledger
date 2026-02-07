@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+a.active{
+  border-bottom: 2px solid rgba(229, 107, 8, 0.879);
+}
